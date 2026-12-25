@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+data
+.vercel
+.env
+.env.*
+!.env.example
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
